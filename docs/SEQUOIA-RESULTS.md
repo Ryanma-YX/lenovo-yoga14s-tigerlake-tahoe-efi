@@ -13,7 +13,7 @@
 | `profiles/config-sequoia-noaccel.plist` | 安装、初次进入桌面或无加速诊断；保留 `-wex-noaccel`。 |
 | `profiles/config-sequoia-accelerated.plist` | 已安装匹配 Graphics 包后的 3D 配置；本机需同时隔离 VA 插件来规避 App Store 冻结。 |
 
-两份 Sequoia 配置仅在 `-wex-noaccel` 上不同，身份字段均已脱敏。它们包含 Darwin 24 专用 AirportItlwm 条目，Tahoe 的同名 bundle identifier 条目只适用于 Darwin 25+，不会同时加载。
+两份 Sequoia 配置仅在 `-wex-noaccel` 上不同，身份字段均已脱敏。2026-11-14 同步 [AWDL 无线配置](AWDL-SEQUOIA.md)：禁用旧 AirportItlwm 和 IntelBTPatcher，启用 Darwin 24 专用 ForbiddenItlwm 与 BTLEAdvFixup。主 `EFI/OC/config.plist` 仍保留原 Tahoe 基线。
 
 生成带有自己原有身份的副本：
 

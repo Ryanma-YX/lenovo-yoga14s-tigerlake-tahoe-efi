@@ -104,5 +104,19 @@
     "repository": "1Revenger1/ECEnabler",
     "status": 404,
     "note": "No license response; do not infer a license from another component."
+  },
+  "ForbiddenItlwm": {
+    "repository": "retropineaple/ForbiddenItlwm",
+    "ref": "69e88fa0fdb0ef7122f2aee81111651c32260a62",
+    "spdx": "GPL-2.0",
+    "notice": "licenses/ForbiddenItlwm-LICENSE.txt",
+    "url": "https://github.com/retropineaple/ForbiddenItlwm/blob/69e88fa0fdb0ef7122f2aee81111651c32260a62/LICENSE"
+  },
+  "BTLEAdvFixup": {
+    "repository": "retropineaple/ForbiddenItlwm",
+    "ref": "69e88fa0fdb0ef7122f2aee81111651c32260a62",
+    "spdx": "GPL-3.0-only",
+    "notice": "licenses/BTLEAdvFixup-LICENSE.txt",
+    "url": "https://github.com/retropineaple/ForbiddenItlwm/blob/69e88fa0fdb0ef7122f2aee81111651c32260a62/BTLEAdvFixup/LICENSE"
   }
 }

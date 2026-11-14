@@ -14,6 +14,7 @@ Each component remains subject to its upstream copyright and license. Available 
 | AMFIPass Mod distribution | https://github.com/b00t0x/WhateverXe-Graphics |
 | AppleALC | https://github.com/acidanthera/AppleALC |
 | AirportItlwm Tahoe / Sequoia builds | https://github.com/laobamac/itlwm |
+| ForbiddenItlwm / BTLEAdvFixup Sequoia builds | https://github.com/retropineaple/ForbiddenItlwm/tree/v0.5.4-beta.2 |
 | SimpleHDA | https://github.com/laobamac/SimpleHDA |
 | BlueToolFixup | https://github.com/acidanthera/BrcmPatchRAM |
 | Intel Bluetooth drivers | https://github.com/OpenIntelWireless/IntelBluetoothFirmware |
@@ -29,5 +30,7 @@ Each component remains subject to its upstream copyright and license. Available 
 | OpCore-Simplify patch baseline | https://github.com/lzhoang2801/OpCore-Simplify |
 
 Some upstream projects use copyleft licenses. Their linked source repositories and exact revisions, where available, are part of the component provenance. Package inclusion does not imply that licenses from unrelated projects apply to those files.
+
+ForbiddenItlwm and BTLEAdvFixup were rebuilt from the linked fixed source revision; see [Sequoia AWDL provenance](docs/AWDL-SEQUOIA.md). Their GPL notices and Intel firmware redistribution notice are retained in `licenses/`.
 
 Apple recovery images and the WhateverXe Graphics installer payload are not redistributed here. This repository does not bundle firmware dumps, Windows recovery data, disk images or machine-specific raw diagnostic reports.

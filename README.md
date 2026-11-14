@@ -4,6 +4,8 @@
 
 本仓库归档联想 Yoga 14s 2021（82G2）、i5-1135G7、Iris Xe `8086:9A49` 的 OpenCore 配置。2026-10-26 已完成 Sequoia 15.8.1 / 24H32 安装，外接 SSD 独立引导与桌面 3D 可用，触控板定向补丁保留。
 
+**2026-11-14：机主报告 Sequoia 15.8.1 / AX201 的 AWDL 候选驱动测试成功。** 两份 Sequoia profile 已同步 ForbiddenItlwm 与 BTLEAdvFixup 的无线配置；构建来源、验证范围及回退方法见 [AWDL 实测记录](docs/AWDL-SEQUOIA.md)。这是无线配置更新，其他整机配置仍保留原归档，不代表当前内置 EFI 的完整同步。
+
 **Sequoia 的 App Store 视频会触发 GPU 挂起；隔离 VA 视频插件后机主确认可打开，并保留桌面 3D。** 硬件视频编解码及全部图形负载尚未验证稳定。当前结果和新配置见 [Sequoia 实测与恢复](docs/SEQUOIA-RESULTS.md)，脚本见 [视频工具](tools/graphics/README.md)。
 
 仓库主 `EFI/OC/config.plist` 保留 Tahoe 无加速历史基线；`profiles/config-sequoia-noaccel.plist` 和 `config-sequoia-accelerated.plist` 是新增的脱敏 Sequoia 配置。两者恢复 `ProvideCurrentCpuInfo=true`、`SetupVirtualMap=false` 后仍能启动，保留 ExtraMsrs 与无 MAT 组合。使用时选定 profile 并填回自己的原有身份。
@@ -22,7 +24,7 @@
 | 内存 | 16GB |
 | 核显 | Intel Iris Xe，`8086:9A49` |
 | 内屏 | Sequoia 日志为 2880×1800 / 90Hz、30-bit；背光行为待验证 |
-| 无线 | Intel AX201；实际联网稳定性待验证 |
+| 无线 | Intel AX201；2026-11-14 机主报告 AWDL 候选测试成功，长期稳定性未验证 |
 | 音频 | ALC287；音频、麦克风待验证 |
 | SMBIOS | `MacBookPro16,2` |
 | 引导器 | OpenCore 1.0.8 **RELEASE**，OpenCore 调试文件输出已关闭 |
@@ -120,6 +122,7 @@ python tools/validate_efi.py
 - [OpenCorePkg](https://github.com/acidanthera/OpenCorePkg) 与 Acidanthera 驱动项目
 - [OpCore-Simplify](https://github.com/lzhoang2801/OpCore-Simplify)：生成器基线；本地 Xe 扩展补丁在 `patches/`，本机最终修正以本仓库 EFI 为准
 - [WhateverXe](https://github.com/b00t0x/WhateverXe) / [WhateverXe Graphics](https://github.com/b00t0x/WhateverXe-Graphics)
+- [ForbiddenItlwm / BTLEAdvFixup](https://github.com/retropineaple/ForbiddenItlwm/tree/v0.5.4-beta.2)：Sequoia AWDL 候选驱动与蓝牙广播配套
 - [同款 CPU 的 Samsung 参考](https://github.com/lshbluesky/Samsung-NT750XDA-KF59U-Hackintosh#-install-guide)：明确记录 ExtraMsrs 与 EXITBS 的关联；该参考主要覆盖到 Sonoma，不等于本机 Tahoe 的直接证明
 - [同款 CPU 的 Lenovo 参考](https://github.com/keserbaros1/Hackintosh-Lenovo-Ideapad-5-14ITL05-i5-1135G7-EFI-Tigerlake)
 - laobamac、OpenIntelWireless、USBToolBox、VoodooI2C、YogaSMC、RehabMan 及各组件作者

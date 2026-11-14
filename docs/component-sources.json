@@ -181,5 +181,23 @@
       "24.0.0",
       "24.99.99"
     ]
+  },
+  "ForbiddenItlwm": {
+    "repository": "retropineaple/ForbiddenItlwm",
+    "ref": "69e88fa0fdb0ef7122f2aee81111651c32260a62",
+    "version": "0.5.4",
+    "target": "Sequoia",
+    "build_commit": "e75a174dc032ef67c13c6f51772919586f0292f3",
+    "build_url": "https://github.com/Ryanma-YX/ForbiddenItlwm/actions/runs/43553903670",
+    "provenance": "docs/AWDL-SEQUOIA.md"
+  },
+  "BTLEAdvFixup": {
+    "repository": "retropineaple/ForbiddenItlwm",
+    "ref": "69e88fa0fdb0ef7122f2aee81111651c32260a62",
+    "version": "0.9.1",
+    "target": "Sequoia",
+    "build_commit": "e75a174dc032ef67c13c6f51772919586f0292f3",
+    "build_url": "https://github.com/Ryanma-YX/ForbiddenItlwm/actions/runs/43553903670",
+    "provenance": "docs/AWDL-SEQUOIA.md"
   }
 }
